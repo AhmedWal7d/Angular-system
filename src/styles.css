@@ -1,1 +1,15 @@
-/* You can add global styles to this file, and also import other style files */
+
+
+
+.text-teal{
+    color: teal;
+}
+.btn-sm-crud{
+    background: #096b6be8 !important;
+    color: white !important;
+}
+
+.h-40{
+    height: 40px !important;
+    background-color: #80808017 !important;
+}
